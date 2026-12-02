@@ -6,5 +6,8 @@ parameters:
     - src/DataFixtures
     - src/Repository
   reportUnmatchedIgnoredErrors: false
+  ignoreErrors:
+    - identifier: method.unused
+      path: src/Kernel.php
   editorUrl: 'phpstorm://open?file=%%file%%&line=%%line%%'
   editorUrlTitle: '%%relFile%%:%%line%%'
